@@ -21,10 +21,6 @@
   margin-right: auto;
 }
 
-.logo {
-  font-size: 1.1rem;
-}
-
 .brandName {
   font-weight: 600;
   font-size: 0.95rem;
@@ -58,18 +54,56 @@
   font-weight: 600;
 }
 
+.controls {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.langToggle {
+  display: flex;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.langBtn {
+  background: none;
+  border: none;
+  padding: 0.35rem 0.6rem;
+  font-family: inherit;
+  font-size: 0.75rem;
+  font-weight: 600;
+  line-height: 1;
+  color: var(--text-muted);
+  cursor: pointer;
+  transition: background-color 0.15s, color 0.15s;
+}
+
+.langBtn:hover {
+  color: var(--text-primary);
+}
+
+.langActive {
+  background-color: var(--code-inline-bg);
+  color: var(--text-primary);
+}
+
 .themeToggle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2rem;
+  height: 1.9rem;
   background: none;
   border: 1px solid var(--border);
   border-radius: 8px;
-  padding: 0.3rem 0.6rem;
   cursor: pointer;
-  font-size: 1rem;
-  line-height: 1;
   color: var(--text-secondary);
-  transition: border-color 0.15s;
+  transition: border-color 0.15s, color 0.15s;
 }
 
 .themeToggle:hover {
   border-color: var(--accent);
+  color: var(--accent);
 }

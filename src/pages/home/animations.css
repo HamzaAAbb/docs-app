@@ -1,0 +1,43 @@
+/* Shared, deliberately subtle motion for the Home page options. */
+
+/* Fade-in on scroll (see useReveal.js) */
+[data-reveal] {
+  opacity: 0;
+  transform: translateY(12px);
+  transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+  transition-delay: var(--reveal-delay, 0ms);
+}
+
+[data-reveal][data-visible] {
+  opacity: 1;
+  transform: none;
+}
+
+/* Opening text: lines fade up one after another on page load */
+@keyframes home-fade-up {
+  from { opacity: 0; transform: translateY(10px); }
+  to   { opacity: 1; transform: none; }
+}
+
+.home-intro > * {
+  animation: home-fade-up 0.7s ease-out both;
+}
+
+.home-intro > *:nth-child(2) { animation-delay: 0.08s; }
+.home-intro > *:nth-child(3) { animation-delay: 0.16s; }
+.home-intro > *:nth-child(4) { animation-delay: 0.24s; }
+
+/* Respect the system "reduce motion" setting */
+@media (prefers-reduced-motion: reduce) {
+  [data-home] *,
+  [data-home] *::before,
+  [data-home] *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+
+  [data-home] [data-reveal] {
+    opacity: 1;
+    transform: none;
+  }
+}

@@ -1,0 +1,10 @@
+{
+    "permissions": {
+        "deny": [
+            "Read(/src/docs/**)",
+            "Read(/public/images/**)",
+            "Read(/src/config.js)",
+            "Read(/src/formPlaceholders.js)"
+        ]
+    }
+}

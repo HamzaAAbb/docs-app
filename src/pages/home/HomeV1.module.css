@@ -1,0 +1,382 @@
+.page {
+  padding-top: var(--nav-height);
+}
+
+/* ── Hero ── */
+.hero {
+  /* Blue gradient laid over the photo, so the photo shows through faintly */
+  background-image:
+    linear-gradient(135deg, rgba(10, 58, 92, 0.93) 0%, rgba(15, 136, 202, 0.82) 100%),
+    url('/images/image.png');
+  background-size: cover;
+  background-position: center;
+  background-color: #0a3a5c;
+  color: #fff;
+  padding: 6rem 1.5rem 5rem;
+}
+
+.heroInner {
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.eyebrow {
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  opacity: 0.85;
+  margin-bottom: 1rem;
+}
+
+.heroTitle {
+  font-size: clamp(2rem, 4.5vw, 3.2rem);
+  font-weight: 600;
+  line-height: 1.15;
+  max-width: 760px;
+  margin-bottom: 1.25rem;
+}
+
+.heroSubtitle {
+  font-size: 1.1rem;
+  line-height: 1.7;
+  max-width: 680px;
+  opacity: 0.92;
+  margin-bottom: 2.25rem;
+}
+
+.heroActions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+.btnLight,
+.btnOutline {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.7rem 1.5rem;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  font-weight: 500;
+  text-decoration: none;
+  transition: background-color 0.2s, border-color 0.2s, color 0.2s, transform 0.2s;
+}
+
+.btnLight:hover,
+.btnOutline:hover {
+  transform: translateY(-1px);
+}
+
+.btnLight {
+  background-color: #fff;
+  color: #0a3a5c;
+}
+
+.btnLight:hover {
+  background-color: #e6f3fa;
+  text-decoration: none;
+}
+
+.btnOutline {
+  border: 1px solid rgba(255, 255, 255, 0.7);
+  color: #fff;
+}
+
+.btnOutline:hover {
+  background-color: rgba(255, 255, 255, 0.12);
+  border-color: #fff;
+  text-decoration: none;
+}
+
+/* ── Sections ── */
+.section {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 4.5rem 1.5rem;
+}
+
+/* Full-width tinted band; content stays centred */
+.alt {
+  max-width: none;
+  background-color: var(--surface);
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+}
+
+.sectionInner {
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.sectionTitle {
+  font-size: 1.75rem;
+  font-weight: 600;
+  color: var(--text-primary);
+  margin-bottom: 0.75rem;
+}
+
+.sectionIntro {
+  font-size: 1rem;
+  color: var(--text-secondary);
+  max-width: 720px;
+  line-height: 1.7;
+  margin-bottom: 2.5rem;
+}
+
+.sectionTitle + .grid4 {
+  margin-top: 2rem;
+}
+
+/* ── Grids ── */
+.grid4,
+.grid3,
+.grid2 {
+  display: grid;
+  gap: 1.25rem;
+}
+
+.grid4 { grid-template-columns: repeat(4, 1fr); }
+.grid3 { grid-template-columns: repeat(3, 1fr); }
+.grid2 { grid-template-columns: repeat(2, 1fr); }
+
+/* ── Cards ── */
+.card,
+.factCard,
+.lineCard,
+.linkCard {
+  background-color: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 1.5rem;
+  transition: border-color 0.2s, box-shadow 0.2s, transform 0.2s;
+}
+
+/* Gentle lift on hover */
+.card:hover,
+.factCard:hover,
+.lineCard:hover,
+.linkCard:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 18px rgba(10, 58, 92, 0.08);
+}
+
+.alt .card {
+  background-color: var(--bg);
+}
+
+.factCard {
+  border-top: 3px solid var(--accent);
+}
+
+.lineCard {
+  border-left: 3px solid var(--accent);
+}
+
+.linkCard {
+  display: flex;
+  gap: 1rem;
+  align-items: flex-start;
+  text-decoration: none;
+}
+
+.linkCard:hover {
+  border-color: var(--accent);
+  text-decoration: none;
+}
+
+.arrow {
+  display: inline-block;
+  vertical-align: -3px;
+  transition: transform 0.2s;
+}
+
+.linkCard:hover .arrow {
+  transform: translateX(3px);
+}
+
+.icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.6rem;
+  height: 2.6rem;
+  border-radius: 10px;
+  background-color: rgba(15, 136, 202, 0.1);
+  color: var(--accent);
+  margin-bottom: 1rem;
+  transition: background-color 0.2s;
+}
+
+.card:hover .icon,
+.factCard:hover .icon,
+.linkCard:hover .icon {
+  background-color: rgba(15, 136, 202, 0.16);
+}
+
+.linkCard .icon {
+  flex-shrink: 0;
+  margin-bottom: 0;
+}
+
+.cardTitle {
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--text-primary);
+  margin-bottom: 0.4rem;
+}
+
+.cardText {
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+  line-height: 1.6;
+}
+
+/* ── MATLAB band (same layout as option 2) ── */
+.matlab {
+  /* Blue gradient laid over the photo, so the photo shows through faintly */
+  background-image:
+    linear-gradient(135deg, rgba(10, 58, 92, 0.94) 0%, rgba(12, 95, 143, 0.86) 100%),
+    url('/images/image2.jpeg');
+  background-size: cover;
+  background-position: center;
+  background-color: #0a3a5c;
+  color: #fff;
+}
+
+.matlabInner {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 4.5rem 1.5rem;
+  display: grid;
+  grid-template-columns: 1fr 1.2fr;
+  gap: 3.5rem;
+  align-items: center;
+}
+
+.badge {
+  display: inline-block;
+  padding: 0.2rem 0.7rem;
+  border-radius: 999px;
+  background-color: rgba(255, 255, 255, 0.15);
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  margin-bottom: 0.9rem;
+}
+
+.matlabTitle {
+  font-size: 1.9rem;
+  font-weight: 600;
+  margin-bottom: 0.75rem;
+}
+
+.matlabIntro {
+  font-size: 1rem;
+  line-height: 1.7;
+  opacity: 0.9;
+}
+
+.matlabDownload {
+  margin-top: 1.75rem;
+}
+
+/* Vertical timeline */
+.timeline {
+  list-style: none;
+  position: relative;
+}
+
+.timeline::before {
+  content: '';
+  position: absolute;
+  left: 1.1rem;
+  top: 1rem;
+  bottom: 1rem;
+  width: 2px;
+  background-color: rgba(255, 255, 255, 0.3);
+}
+
+.timelineItem {
+  position: relative;
+  display: flex;
+  gap: 1.25rem;
+  padding: 0.9rem 0;
+}
+
+.timelineNumber {
+  flex-shrink: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.2rem;
+  height: 2.2rem;
+  border-radius: 50%;
+  background-color: #fff;
+  color: #0a3a5c;
+  font-weight: 700;
+  z-index: 1;
+}
+
+.timelineTitle {
+  font-size: 1rem;
+  font-weight: 600;
+  margin-bottom: 0.2rem;
+}
+
+.timelineText {
+  font-size: 0.9rem;
+  line-height: 1.6;
+  opacity: 0.88;
+}
+
+/* Step hover: soft ring on the number, text nudges right */
+.timelineNumber {
+  transition: box-shadow 0.2s;
+}
+
+.timelineItem > div {
+  transition: transform 0.2s;
+}
+
+.timelineItem:hover .timelineNumber {
+  box-shadow: 0 0 0 5px rgba(255, 255, 255, 0.18);
+}
+
+.timelineItem:hover > div {
+  transform: translateX(3px);
+}
+
+/* ── Responsive ── */
+@media (max-width: 900px) {
+  .grid4 {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .matlabInner {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+
+  .grid3 {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .hero {
+    padding: 4rem 1.25rem 3.5rem;
+  }
+
+  .section {
+    padding: 3rem 1.25rem;
+  }
+
+  .grid4,
+  .grid3,
+  .grid2 {
+    grid-template-columns: 1fr;
+  }
+}

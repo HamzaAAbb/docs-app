@@ -1,0 +1,452 @@
+.page {
+  padding-top: var(--nav-height);
+  padding-bottom: 4rem;
+}
+
+/* ── Hero: dark in both themes, photo showing through faintly ── */
+.hero {
+  background-color: #0a2235;
+  background-image:
+    radial-gradient(circle at 50% 0%, rgba(15, 136, 202, 0.45), transparent 60%),
+    linear-gradient(180deg, rgba(10, 34, 53, 0.88) 0%, rgba(10, 34, 53, 0.95) 100%),
+    url('/images/image.png');
+  background-size: cover;
+  background-position: center;
+  color: #fff;
+  padding: 6rem 1.5rem 9rem;
+  text-align: center;
+}
+
+.heroInner {
+  max-width: 820px;
+  margin: 0 auto;
+}
+
+.eyebrow {
+  display: inline-block;
+  padding: 0.3rem 0.9rem;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  border-radius: 999px;
+  font-size: 0.78rem;
+  font-weight: 500;
+  letter-spacing: 0.04em;
+  margin-bottom: 1.5rem;
+  background-color: rgba(255, 255, 255, 0.06);
+}
+
+.heroTitle {
+  font-size: clamp(2rem, 5vw, 3.4rem);
+  font-weight: 600;
+  line-height: 1.12;
+  margin-bottom: 1.25rem;
+}
+
+.heroSubtitle {
+  font-size: 1.08rem;
+  line-height: 1.7;
+  opacity: 0.88;
+  max-width: 680px;
+  margin: 0 auto 2.25rem;
+}
+
+.actions {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+.btnLight,
+.btnOutline,
+.btnPrimary {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.75rem 1.6rem;
+  border-radius: 999px;
+  font-size: 0.95rem;
+  font-weight: 500;
+  text-decoration: none;
+  transition: background-color 0.2s, border-color 0.2s, transform 0.2s;
+}
+
+.btnLight:hover,
+.btnOutline:hover,
+.btnPrimary:hover {
+  transform: translateY(-1px);
+}
+
+.btnLight {
+  background-color: #fff;
+  color: #0a2235;
+}
+
+.btnLight:hover {
+  background-color: #e6f3fa;
+  text-decoration: none;
+}
+
+.btnOutline {
+  border: 1px solid rgba(255, 255, 255, 0.6);
+  color: #fff;
+}
+
+.btnOutline:hover {
+  background-color: rgba(255, 255, 255, 0.1);
+  text-decoration: none;
+}
+
+.btnPrimary {
+  background-color: var(--accent);
+  color: #fff;
+}
+
+.btnPrimary:hover {
+  background-color: var(--accent-hover);
+  text-decoration: none;
+}
+
+/* ── Facts strip ── */
+.strip {
+  position: relative;
+  max-width: 1050px;
+  margin: -5.5rem auto 0;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  background-color: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  box-shadow: 0 16px 40px rgba(10, 34, 53, 0.18);
+  overflow: hidden;
+}
+
+.stripItem {
+  padding: 1.75rem 1.5rem;
+  text-align: center;
+}
+
+.stripItem + .stripItem {
+  border-left: 1px solid var(--border);
+}
+
+.stripIcon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.75rem;
+  height: 2.75rem;
+  border-radius: 10px;
+  background-color: rgba(15, 136, 202, 0.1);
+  color: var(--accent);
+  margin-bottom: 0.8rem;
+}
+
+.stripTitle {
+  font-size: 0.98rem;
+  font-weight: 600;
+  color: var(--text-primary);
+  margin-bottom: 0.35rem;
+}
+
+.stripText {
+  font-size: 0.85rem;
+  color: var(--text-secondary);
+  line-height: 1.55;
+}
+
+/* ── Tabs ── */
+.tabsSection {
+  max-width: 1050px;
+  margin: 4.5rem auto 0;
+  padding: 0 1.5rem;
+}
+
+.tabList {
+  display: flex;
+  justify-content: center;
+  gap: 0.35rem;
+  padding: 0.35rem;
+  width: fit-content;
+  margin: 0 auto 2.5rem;
+  background-color: var(--code-inline-bg);
+  border-radius: 999px;
+}
+
+.tab {
+  padding: 0.55rem 1.25rem;
+  border: none;
+  border-radius: 999px;
+  background: none;
+  font-family: inherit;
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: var(--text-secondary);
+  cursor: pointer;
+  transition: background-color 0.15s, color 0.15s;
+}
+
+.tab:hover {
+  color: var(--text-primary);
+}
+
+.tabActive {
+  background-color: var(--accent);
+  color: #fff;
+}
+
+.tabActive:hover {
+  color: #fff;
+}
+
+.tabPanel {
+  min-height: 300px;
+  animation: panel-in 0.3s ease-out;
+}
+
+/* Soft cross-fade when switching tabs */
+@keyframes panel-in {
+  from { opacity: 0; transform: translateY(6px); }
+  to   { opacity: 1; transform: none; }
+}
+
+.panelIntro {
+  max-width: 720px;
+  margin: 0 auto 2rem;
+  text-align: center;
+  font-size: 1rem;
+  line-height: 1.7;
+  color: var(--text-secondary);
+}
+
+.grid3,
+.grid2 {
+  display: grid;
+  gap: 1rem;
+}
+
+.grid3 { grid-template-columns: repeat(3, 1fr); }
+.grid2 { grid-template-columns: repeat(2, 1fr); }
+
+.miniCard {
+  display: flex;
+  gap: 0.9rem;
+  padding: 1.25rem;
+  background-color: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.miniCard:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 18px rgba(10, 34, 53, 0.08);
+}
+
+.miniIcon {
+  flex-shrink: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.4rem;
+  height: 2.4rem;
+  border-radius: 9px;
+  background-color: rgba(15, 136, 202, 0.1);
+  color: var(--accent);
+}
+
+.check {
+  flex-shrink: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 1.6rem;
+  height: 1.6rem;
+  border-radius: 50%;
+  background-color: var(--accent);
+  color: #fff;
+  font-size: 0.8rem;
+  font-weight: 700;
+}
+
+.itemTitle {
+  font-size: 0.98rem;
+  font-weight: 600;
+  color: var(--text-primary);
+  margin-bottom: 0.25rem;
+}
+
+.itemText {
+  font-size: 0.88rem;
+  color: var(--text-secondary);
+  line-height: 1.6;
+}
+
+/* MATLAB stepper: horizontal with a connecting line */
+.stepper {
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1.5rem;
+  position: relative;
+  text-align: center;
+}
+
+.stepper::before {
+  content: '';
+  position: absolute;
+  top: 1.2rem;
+  left: 12.5%;
+  right: 12.5%;
+  height: 2px;
+  background-color: var(--border);
+}
+
+.stepperItem {
+  position: relative;
+}
+
+.stepperNumber {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.4rem;
+  height: 2.4rem;
+  border-radius: 50%;
+  background-color: var(--accent);
+  color: #fff;
+  font-weight: 700;
+  margin-bottom: 0.9rem;
+  box-shadow: 0 0 0 6px var(--bg);
+}
+
+.center {
+  text-align: center;
+  margin-top: 2.5rem;
+}
+
+/* ── Closing call to action ── */
+.cta {
+  max-width: 1050px;
+  margin: 5rem auto 0;
+  padding: 3rem 1.5rem;
+  text-align: center;
+  border-top: 1px solid var(--border);
+}
+
+.ctaTitle {
+  font-size: 1.75rem;
+  font-weight: 600;
+  color: var(--text-primary);
+  margin-bottom: 0.5rem;
+}
+
+.ctaText {
+  color: var(--text-secondary);
+  margin-bottom: 2rem;
+}
+
+.ctaCards {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 340px));
+  justify-content: center;
+  gap: 1.25rem;
+}
+
+.ctaCard {
+  padding: 1.75rem 1.5rem;
+  background-color: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  text-decoration: none;
+  transition: border-color 0.2s, box-shadow 0.2s, transform 0.2s;
+}
+
+.ctaCard:hover {
+  border-color: var(--accent);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 18px rgba(10, 34, 53, 0.08);
+  text-decoration: none;
+}
+
+.ctaIcon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 3rem;
+  height: 3rem;
+  border-radius: 12px;
+  background-color: rgba(15, 136, 202, 0.1);
+  color: var(--accent);
+  margin-bottom: 0.9rem;
+}
+
+.miniCard:hover .miniIcon,
+.ctaCard:hover .ctaIcon {
+  background-color: rgba(15, 136, 202, 0.18);
+}
+
+.miniIcon,
+.ctaIcon {
+  transition: background-color 0.2s;
+}
+
+/* ── Responsive ── */
+@media (max-width: 900px) {
+  .strip {
+    grid-template-columns: repeat(2, 1fr);
+    margin-left: 1.5rem;
+    margin-right: 1.5rem;
+  }
+
+  .stripItem + .stripItem {
+    border-left: none;
+  }
+
+  .stripItem:nth-child(even) {
+    border-left: 1px solid var(--border);
+  }
+
+  .stripItem:nth-child(n + 3) {
+    border-top: 1px solid var(--border);
+  }
+
+  .grid3 {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .stepper {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .stepper::before {
+    display: none;
+  }
+}
+
+@media (max-width: 600px) {
+  .hero {
+    padding: 4rem 1.25rem 8rem;
+  }
+
+  .strip,
+  .grid3,
+  .grid2,
+  .stepper,
+  .ctaCards {
+    grid-template-columns: 1fr;
+  }
+
+  .stripItem:nth-child(even) {
+    border-left: none;
+  }
+
+  .stripItem + .stripItem {
+    border-top: 1px solid var(--border);
+  }
+
+  .tabList {
+    flex-direction: column;
+    width: 100%;
+    border-radius: 16px;
+  }
+}

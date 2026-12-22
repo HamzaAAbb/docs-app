@@ -1,0 +1,446 @@
+.page {
+  padding-top: var(--nav-height);
+}
+
+/* ── Hero ── */
+.hero {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 5rem 1.5rem 4.5rem;
+  display: grid;
+  grid-template-columns: 1.15fr 1fr;
+  gap: 3.5rem;
+  align-items: center;
+}
+
+.eyebrow {
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin-bottom: 1rem;
+}
+
+.heroTitle {
+  font-size: clamp(2rem, 4vw, 2.9rem);
+  font-weight: 600;
+  line-height: 1.15;
+  color: var(--text-primary);
+  margin-bottom: 1.25rem;
+}
+
+.heroSubtitle {
+  font-size: 1.05rem;
+  line-height: 1.7;
+  color: var(--text-secondary);
+  margin-bottom: 2rem;
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+.btnPrimary,
+.btnOutline,
+.btnLight {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.7rem 1.4rem;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  font-weight: 500;
+  text-decoration: none;
+  transition: background-color 0.2s, border-color 0.2s, transform 0.2s;
+}
+
+.btnPrimary:hover,
+.btnOutline:hover,
+.btnLight:hover {
+  transform: translateY(-1px);
+}
+
+.btnPrimary {
+  background-color: var(--accent);
+  color: #fff;
+}
+
+.btnPrimary:hover {
+  background-color: var(--accent-hover);
+  text-decoration: none;
+}
+
+.btnOutline {
+  border: 1px solid var(--border);
+  color: var(--text-primary);
+}
+
+.btnOutline:hover {
+  border-color: var(--accent);
+  text-decoration: none;
+}
+
+.btnLight {
+  margin-top: 1.75rem;
+  background-color: #fff;
+  color: #0a3a5c;
+}
+
+.btnLight:hover {
+  background-color: #e6f3fa;
+  text-decoration: none;
+}
+
+/* Resources panel */
+.panel {
+  background-color: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  box-shadow: 0 12px 32px rgba(10, 58, 92, 0.12);
+  overflow: hidden;
+}
+
+.panelHeader {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.75rem 1rem;
+  border-bottom: 1px solid var(--border);
+  background-color: var(--bg);
+}
+
+.panelTitle {
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--text-secondary);
+}
+
+.panelList {
+  list-style: none;
+  padding: 0.5rem 0;
+}
+
+.panelItem {
+  display: flex;
+  gap: 0.9rem;
+  padding: 0.9rem 1.25rem;
+}
+
+.panelItem + .panelItem {
+  border-top: 1px dashed var(--border);
+}
+
+.panelIcon {
+  flex-shrink: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.3rem;
+  height: 2.3rem;
+  border-radius: 9px;
+  background-color: rgba(15, 136, 202, 0.1);
+  color: var(--accent);
+}
+
+.panelItemTitle {
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.panelItemText {
+  font-size: 0.85rem;
+  color: var(--text-secondary);
+  line-height: 1.5;
+}
+
+/* ── Two-column rows ── */
+.row {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 4rem 1.5rem;
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: 3rem;
+}
+
+.rowHead {
+  align-self: start;
+  position: sticky;
+  top: calc(var(--nav-height) + 1.5rem);
+}
+
+.rowTitle {
+  font-size: 1.6rem;
+  font-weight: 600;
+  color: var(--text-primary);
+  margin-bottom: 0.75rem;
+  padding-left: 0.9rem;
+  border-left: 4px solid var(--accent);
+  line-height: 1.25;
+}
+
+.rowIntro {
+  font-size: 0.95rem;
+  color: var(--text-secondary);
+  line-height: 1.7;
+}
+
+.divider {
+  max-width: 1052px;
+  margin: 0 auto;
+  border: none;
+  border-top: 1px solid var(--border);
+}
+
+.itemTitle {
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--text-primary);
+  margin-bottom: 0.25rem;
+}
+
+.itemText {
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+  line-height: 1.6;
+}
+
+/* Research list */
+.researchList {
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.75rem 2rem;
+}
+
+.researchItem {
+  display: flex;
+  gap: 1rem;
+}
+
+.researchIcon {
+  flex-shrink: 0;
+  transition: background-color 0.2s;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.75rem;
+  height: 2.75rem;
+  border-radius: 10px;
+  background-color: rgba(15, 136, 202, 0.1);
+  color: var(--accent);
+}
+
+/* Icon tile picks up a hint of the accent colour on hover */
+.researchItem:hover .researchIcon,
+.startCard:hover .researchIcon {
+  background-color: rgba(15, 136, 202, 0.18);
+}
+
+/* Parallel list */
+.parallelList {
+  list-style: none;
+}
+
+.parallelItem {
+  display: flex;
+  gap: 1.5rem;
+  padding: 1.25rem 0;
+}
+
+.parallelItem + .parallelItem {
+  border-top: 1px solid var(--border);
+}
+
+.parallelItem:first-child {
+  padding-top: 0;
+}
+
+.parallelNumber {
+  flex-shrink: 0;
+  font-size: 1.6rem;
+  font-weight: 600;
+  color: var(--accent);
+  line-height: 1.1;
+  font-variant-numeric: tabular-nums;
+}
+
+/* ── MATLAB band ── */
+.matlab {
+  /* Blue gradient laid over the photo, so the photo shows through faintly */
+  background-image:
+    linear-gradient(135deg, rgba(10, 58, 92, 0.94) 0%, rgba(12, 95, 143, 0.86) 100%),
+    url('/images/image2.jpeg');
+  background-size: cover;
+  background-position: center;
+  background-color: #0a3a5c;
+  color: #fff;
+}
+
+.matlabInner {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 4.5rem 1.5rem;
+  display: grid;
+  grid-template-columns: 1fr 1.2fr;
+  gap: 3.5rem;
+  align-items: center;
+}
+
+.badge {
+  display: inline-block;
+  padding: 0.2rem 0.7rem;
+  border-radius: 999px;
+  background-color: rgba(255, 255, 255, 0.15);
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  margin-bottom: 0.9rem;
+}
+
+.matlabTitle {
+  font-size: 1.9rem;
+  font-weight: 600;
+  margin-bottom: 0.75rem;
+}
+
+.matlabIntro {
+  font-size: 1rem;
+  line-height: 1.7;
+  opacity: 0.9;
+}
+
+/* Vertical timeline */
+.timeline {
+  list-style: none;
+  position: relative;
+}
+
+.timeline::before {
+  content: '';
+  position: absolute;
+  left: 1.1rem;
+  top: 1rem;
+  bottom: 1rem;
+  width: 2px;
+  background-color: rgba(255, 255, 255, 0.3);
+}
+
+.timelineItem {
+  position: relative;
+  display: flex;
+  gap: 1.25rem;
+  padding: 0.9rem 0;
+}
+
+.timelineNumber {
+  flex-shrink: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.2rem;
+  height: 2.2rem;
+  border-radius: 50%;
+  background-color: #fff;
+  color: #0a3a5c;
+  font-weight: 700;
+  z-index: 1;
+}
+
+.timelineTitle {
+  font-size: 1rem;
+  font-weight: 600;
+  margin-bottom: 0.2rem;
+}
+
+.timelineText {
+  font-size: 0.9rem;
+  line-height: 1.6;
+  opacity: 0.88;
+}
+
+/* Step hover: soft ring on the number, text nudges right */
+.timelineNumber {
+  transition: box-shadow 0.2s;
+}
+
+.timelineItem > div {
+  transition: transform 0.2s;
+}
+
+.timelineItem:hover .timelineNumber {
+  box-shadow: 0 0 0 5px rgba(255, 255, 255, 0.18);
+}
+
+.timelineItem:hover > div {
+  transform: translateX(3px);
+}
+
+/* Getting started */
+.startCards {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.25rem;
+}
+
+.startCard {
+  display: flex;
+  gap: 1rem;
+  padding: 1.5rem;
+  background-color: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  text-decoration: none;
+  transition: border-color 0.2s, box-shadow 0.2s, transform 0.2s;
+}
+
+.startCard:hover {
+  border-color: var(--accent);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 18px rgba(15, 136, 202, 0.15);
+  text-decoration: none;
+}
+
+.arrow {
+  display: inline-block;
+  vertical-align: -3px;
+  transition: transform 0.2s;
+}
+
+.startCard:hover .arrow {
+  transform: translateX(3px);
+}
+
+/* ── Responsive ── */
+@media (max-width: 900px) {
+  .hero,
+  .row,
+  .matlabInner {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+
+  .rowHead {
+    position: static;
+  }
+}
+
+@media (max-width: 600px) {
+  .hero {
+    padding: 3.5rem 1.25rem 3rem;
+  }
+
+  .row {
+    padding: 3rem 1.25rem;
+  }
+
+  .researchList,
+  .startCards {
+    grid-template-columns: 1fr;
+  }
+}

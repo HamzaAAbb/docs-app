@@ -7,7 +7,7 @@ function getInitialTheme() {
     const saved = localStorage.getItem(STORAGE_KEY)
     if (saved === 'dark' || saved === 'light') return saved
   } catch (_) {}
-  return window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'
+  return 'light' // default when nothing is saved
 }
 
 export function useTheme() {
